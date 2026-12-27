@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500" role="img" aria-labelledby="title desc">
+  <title id="title">BVK.OS | Balakumar V.</title>
+  <desc id="desc">Futuristic GitHub profile header for Balakumar V.</desc>
+
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050914"/>
+      <stop offset="55%" stop-color="#10112B"/>
+      <stop offset="100%" stop-color="#180D30"/>
+    </linearGradient>
+
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00F5D4"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#C6FF00"/>
+    </linearGradient>
+
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity=".25"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#A855F7" stroke-opacity=".12"/>
+    </pattern>
+
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1500" height="500" fill="url(#background)"/>
+  <rect width="1500" height="500" fill="url(#grid)"/>
+  <circle cx="1100" cy="200" r="350" fill="url(#glow)"/>
+
+  <!-- Interface border -->
+  <path d="M45 25H1455L1475 45V455L1455 475H45L25 455V45Z"
+        fill="none" stroke="url(#neon)" stroke-width="2"/>
+
+  <!-- Window controls -->
+  <circle cx="65" cy="60" r="8" fill="#FF605C"/>
+  <circle cx="90" cy="60" r="8" fill="#FFBD44"/>
+  <circle cx="115" cy="60" r="8" fill="#00CA4E"/>
+
+  <!-- System label -->
+  <text x="145" y="68"
+        font-family="monospace"
+        font-size="23"
+        font-weight="bold"
+        fill="#FFFFFF">BVK.OS</text>
+
+  <text x="265" y="68"
+        font-family="monospace"
+        font-size="15"
+        fill="#C4B5FD">v2.0</text>
+
+  <text x="1430" y="68"
+        font-family="monospace"
+        font-size="16"
+        text-anchor="end"
+        fill="#00F5D4">PERSONAL ENGINEERING ENVIRONMENT</text>
+
+  <line x1="45" y1="90" x2="1455" y2="90"
+        stroke="#A855F7" stroke-opacity=".5"/>
+
+  <!-- Terminal prompt -->
+  <text x="110" y="160"
+        font-family="monospace"
+        font-size="24"
+        fill="#00F5D4">
+    &gt; Hello, I'm
+  </text>
+
+  <!-- Main identity -->
+  <text x="105" y="255"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="91"
+        font-weight="900"
+        letter-spacing="2"
+        fill="#FFFFFF">
+    BALAKUMAR
+  </text>
+
+  <text x="800" y="255"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="91"
+        font-weight="900"
+        fill="#00F5D4"
+        filter="url(#softGlow)">
+    V.
+  </text>
+
+  <!-- Developer roles -->
+  <text x="110" y="300"
+        font-family="monospace"
+        font-size="20"
+        letter-spacing="3"
+        fill="#C4B5FD">
+    DEVELOPER  ×  AI ENTHUSIAST  ×  PROBLEM SOLVER
+  </text>
+
+  <!-- Tagline panel -->
+  <rect x="105" y="325" width="890" height="65" rx="12"
+        fill="#00F5D4" fill-opacity=".05"
+        stroke="#00F5D4" stroke-width="1.5"/>
+
+  <text x="550" y="366"
+        font-family="monospace"
+        font-size="23"
+        letter-spacing="3"
+        text-anchor="middle"
+        fill="#00F5D4">
+    ENGINEERING IDEAS INTO REALITY
+  </text>
+
+  <!-- Right-side module -->
+  <rect x="1100" y="135" width="290" height="250" rx="18"
+        fill="#090F20"
+        stroke="#A855F7"
+        stroke-width="1.5"/>
+
+  <text x="1245" y="172"
+        font-family="monospace"
+        font-size="17"
+        text-anchor="middle"
+        fill="#C6FF00">
+    ENGINEERING MODULES
+  </text>
+
+  <line x1="1130" y1="190" x2="1360" y2="190"
+        stroke="#A855F7" stroke-opacity=".5"/>
+
+  <g font-family="monospace" font-size="21">
+    <text x="1130" y="235" fill="#00F5D4">01</text>
+    <text x="1190" y="235" fill="#FFFFFF">FULL STACK</text>
+
+    <text x="1130" y="285" fill="#00F5D4">02</text>
+    <text x="1190" y="285" fill="#FFFFFF">AI / ML</text>
+
+    <text x="1130" y="335" fill="#00F5D4">03</text>
+    <text x="1190" y="335" fill="#FFFFFF">DATA SYSTEMS</text>
+  </g>
+
+  <!-- Bottom telemetry -->
+  <line x1="65" y1="415" x2="1435" y2="415"
+        stroke="url(#neon)" stroke-width="2"/>
+
+  <g font-family="monospace" font-size="18" fill="#FFFFFF">
+    <text x="100" y="450">CSE STUDENT</text>
+    <text x="400" y="450">CGPA 8.55 / 10</text>
+    <text x="740" y="450">2024 - 2028</text>
+    <text x="1050" y="450">200+ LEETCODE</text>
+  </g>
+
+  <!-- Decorative circuit nodes -->
+  <g fill="#00F5D4">
+    <circle cx="65" cy="415" r="4"/>
+    <circle cx="1435" cy="415" r="4"/>
+    <circle cx="105" cy="325" r="4"/>
+    <circle cx="995" cy="390" r="4"/>
+  </g>
+
+  <!-- Animated status indicator -->
+  <circle cx="1410" cy="110" r="5" fill="#C6FF00">
+    <animate attributeName="opacity"
+             values="1;.2;1"
+             dur="2s"
+             repeatCount="indefinite"/>
+  </circle>
+</svg>
